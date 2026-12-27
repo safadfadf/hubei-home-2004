@@ -2,7 +2,7 @@
 
 2004 年夏天的湖北农家院，用 Blender 做的 3D 场景。解压后在自己的 Windows 电脑上，就能渲出一条 3 分 45 秒、31 个镜头、带声音的展示视频。
 
-**下载：** 在 Releases 里下载 hubei-home-2004-render-v3.zip，495 MB。
+**下载：** 点 Code，再点 Download ZIP，约 483 MB，整个解压就能用。
 
 **需要：** Windows、Blender 5.2 LTS、8 GB 显存的显卡。1080p 约留 18 GB 空间，4K 约 52 GB。
 
